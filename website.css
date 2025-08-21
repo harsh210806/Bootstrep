@@ -1,0 +1,152 @@
+body {
+  overflow-x: hidden;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.line {
+    margin-bottom: 10px;
+}
+.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.line1 {
+    font-weight: bold;
+}
+
+.card-title {
+    display: flex;
+    justify-content: center
+}
+
+.title h2 {
+    font-weight: bold;
+    margin-top: 90px;
+    display: flex;
+    justify-content: center;
+}
+.text p {
+    display: flex;
+    justify-content: center;
+    margin-top: 150px;
+    color: grey;
+}
+.row {
+    display: flex;
+    display: grid;
+}
+.men {
+    display: flex;
+    margin-left: 335px;
+    font-size: 10px;
+}
+.photo img {
+    margin-left: 320px;
+}
+
+.re {
+    position: relative;
+    bottom: 250px;
+    left: 350px;
+    font-size: 35px;
+}
+
+.btn1 {
+    position: relative;
+    bottom: 220px;
+    left: 75px;
+    border-radius: 10px;
+    color: white;
+    background-color: gray;
+    font-size: 15px;
+}
+
+.casu {
+    position: relative;
+    bottom: 220px;
+    left: 80px;
+    color: #000;
+}
+
+.title1 h2 {
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    color: grey;
+}
+
+.photo1 img {
+    margin-left: 320px;
+}
+
+.women {
+    display: flex;
+    margin-left: 335px;
+    font-size: 10px;
+}
+.so {
+    position: relative;
+    bottom: 250px;
+    right: 100px;
+    font-size: 35px;
+}
+.border ul{
+    list-style: none;
+}    
+.about {
+    display: flex;
+    margin-left: 390px;
+    font-size: 10px;
+    margin-top: 20px;
+}
+
+.video{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+.contact{
+    display: flex;
+    font-size: 10px;
+    margin-top: 20px;
+    margin-left: 155px;
+}
+.ci{
+    margin-left: 155px;
+}
+.pagination{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+.ab {
+  background-image: url('img25.avif');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  height: 400px;
+  width: 200px;
+  display: flex;           
+  justify-content: center;    
+  align-items: center;        
+}
+.nav-item:hover{
+    transform: scale(1.1);
+    transition: transform 0.4s ease;
+    
+}
+
+.nav-link:hover{
+   color: slategray !important;
+}
+
+
+
+
+
+
+
